@@ -41,6 +41,6 @@ Welcome to the DemonCord-Music wiki!
 
 # Setup
 
-Please see the Setup Page in the wiki to run this bot yourself!
+Please see the <a href="https://github.com/DemonKingSwarn/DemonCord-Music/wiki/Setup-%7C-DemonCord-Music">Setup</a> Page in the wiki to run this bot yourself!
 
 
