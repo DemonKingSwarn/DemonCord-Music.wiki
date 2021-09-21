@@ -1,18 +1,19 @@
 Welcome to the DemonCord-Music wiki!
 
 <img align=center src="https://i.imgur.com/VvXYp5j.png" />
+
 # Features 
 
-Easy to run (just make sure Java is installed, and run!)
-Fast loading of songs
-No external keys needed (besides a Discord Bot token)
-Smooth playback
-Server-specific setup for the “DJ” role that can moderate the music
-Clean and beautiful menus
-Supports many sites, including Youtube, Soundcloud, and more
-Supports many online radio/streams
-Supports local files
-Playlist support (both web/youtube, and local)
+* Easy to run (just make sure Java is installed, and run!)
+* Fast loading of songs
+* No external keys needed (besides a Discord Bot token)
+* Smooth playback
+* Server-specific setup for the “DJ” role that can moderate the music
+* Clean and beautiful menus
+* Supports many sites, including Youtube, Soundcloud, and more
+* Supports many online radio/streams
+* Supports local files
+* Playlist support (both web/youtube, and local)
 
 # Supported sources and formats 
  DemonCord-Music supports all sources and formats supported by <a href="https://github.com/sedmelluq/lavaplayer#supported-formats">lavaplayer</a>:
