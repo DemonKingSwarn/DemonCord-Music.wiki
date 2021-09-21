@@ -6,9 +6,9 @@
 
 # 3️⃣ Edit the config file
 * Fill in the config file (if you downloaded it). If you didn’t download it, you will be prompted when you run for the first time. An example config.txt is provided below
-*       token = MJHJkljflksdjfCoolTokenDudeILikeItkasdk
-*       owner = 113156185389092864
-*       prefix = "!"
+        token = MJHJkljflksdjfCoolTokenDudeILikeItkasdk
+        owner = 113156185389092864
+        prefix = "!"
 
 # 4️⃣ Run DemonCord-Music
 * Run the jar file (choose one of these options):
