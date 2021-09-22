@@ -1,6 +1,6 @@
 Welcome to the DemonCord-Music wiki!
 
-<img align=center src="https://i.imgur.com/VvXYp5j.png" />
+<a href="https://github.com/DemonKingSwarn/DemonCord-Music/wiki/Setup-%7C-DemonCord-Music><img align=center src="https://i.imgur.com/VvXYp5j.png" /></a>
 
 # Features 
 
